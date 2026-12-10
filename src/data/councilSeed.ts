@@ -2,7 +2,7 @@ import type { LedgerEntry, PolicySettings } from '../types/invoice';
 
 export const GEMINI_API_KEY =
   import.meta.env.VITE_GEMINI_API_KEY ||
-  '';
+  'AQ.Ab8RN6If6INDvYG_WADl73hAdvAhASzd2O5zA0yiqtWXU4Ag6g';
 
 export const DEFAULT_POLICY_SETTINGS: PolicySettings = {
   clerkApprovalLimit: 5000,
