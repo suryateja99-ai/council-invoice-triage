@@ -1,5 +1,8 @@
 # The Invoice That Almost Got Paid: Suryateja Chennuri
 
+## Demo: 3–5 minute video
+[Watch the demo video](https://drive.google.com/file/d/1AlurTba9cUlTrEp9Ij1nurxGemK4Am1Z/view?usp=sharing)
+
 ## The problem, in my words
 Every week, a city council’s accounts team is buried under hundreds of supplier invoices arriving as PDFs and scanned images. Right now, staff have to read every single one and type the details into the payment system by hand. When you are dealing with that much repetitive data entry, human mistakes are bound to happen—and last month, one invoice was accidentally paid twice. To fix this, the team needs a straightforward tool that reads each invoice, pulls out the right information, spots errors or duplicates, and clearly flags what is ready to pay versus what needs a person to double-check.
 
